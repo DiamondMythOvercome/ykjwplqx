@@ -36,4 +36,4 @@ All-in-one **Cursor AI Prime** AI solution featuring text, image, and multimodal
 
 ## ⚠️ Disclaimer
 > [!CAUTION]
-> This repository is provided for educational and utility purposes only. Use at your own discretion.
+> This repository is provided for educational and utility purposes only. Use at your own discretion. 
